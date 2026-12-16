@@ -73,7 +73,7 @@ images:
   - name: etcd-druid
     sourceRepository: github.com/gardener/etcd-druid
     repository: europe-docker.pkg.dev/gardener-project/releases/gardener/etcd-druid
-    tag: "v0.39.2"
+    tag: "v0.40.0"
   - name: etcd
     sourceRepository: github.com/etcd-io/etcd
     repository: gcr.io/etcd-development/etcd
@@ -81,7 +81,7 @@ images:
   - name: etcd-backup-restore
     sourceRepository: github.com/gardener/etcd-backup-restore
     repository: europe-docker.pkg.dev/gardener-project/releases/gardener/etcdbrctl
-    tag: "v0.45.3"
+    tag: "v0.46.0"
     resourceId:
       name: etcdbrctl
   - name: dependency-watchdog
@@ -108,7 +108,7 @@ images:
   - name: machine-controller-manager
     sourceRepository: github.com/gardener/machine-controller-manager
     repository: europe-docker.pkg.dev/gardener-project/releases/gardener/machine-controller-manager
-    tag: "v0.63.2"
+    tag: "v0.64.0"
     labels:
       - name: gardener.cloud/cve-categorisation
         value:
